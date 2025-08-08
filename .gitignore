@@ -1,0 +1,8 @@
+env/
+sites/
+logs/
+assets/
+node_modules/
+__pycache__/
+*.pyc
+apps/frappe/
